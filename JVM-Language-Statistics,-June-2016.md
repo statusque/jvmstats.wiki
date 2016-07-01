@@ -29,11 +29,7 @@ Search: *language:xyz pushed:>2016-06-01*, result >= 10
 
 # Update frequency of this list
 
-A script automatically checks Github every month. The list is updated if
-
-* a language changes position, or
-* a language moves above or below the >= 10 active-repos-per-month limit, or
-* a language increases or decreases active-repos-per-month by at least 25%.
+A script automatically checks Github every month and updates this repository with a new report (repository moved in June 2016)
 
 # Java
 

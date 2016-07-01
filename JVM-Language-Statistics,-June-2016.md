@@ -55,6 +55,8 @@ Xtend is steadily growing after establishing itself as a great language for crea
 
 The popular build system *Gradle* is making sure Groovy isn't going away any time soon. A lot of people use Groovy to make tiny DSL's as well.
 
+It is worth noting that Kotlin is now considered the recommended language for Gradle plugin development. It seem likely to us that Kotlin will also be the preferred language for writing Gradle *scripts*, but that remains to be seen. See https://github.com/gradle/gradle-script-kotlin/wiki/Frequently-Asked-Questions for more information.
+
 # Ceylon
 
 Ceylon is a language aimed at large teams, and thus has very strong support for modularity. While actively developed, it has so far not seen widespread adoption. We hope the upcoming Android support will increase interest.

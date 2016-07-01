@@ -1,4 +1,4 @@
-A monthly search on Github gives a good indication of which JVM languages are alive and kicking. The search methodology isn't perfect, but it's a decent indication.
+A monthly search on GitHub gives a good indication of which JVM languages are alive and kicking. The search methodology isn't perfect, but it's a decent indication.
 
 The list of languages does *not* include JRuby, Jython, and so on. To get be considered for the list, it has to predominantly be a JVM language, not just a language with a JVM backend port.
 

@@ -1,10 +1,10 @@
 A monthly search on Github gives a good indication of which JVM languages are alive and kicking. The search methodology isn't perfect, but it's a decent indication.
 
-**Help needed:** We would like to segregate on versions as well, especially for Java. If anyone got a good idea on how to do this reliably, please add an issue explaining how.
-
 The list of languages does *not* include JRuby, Jython, and so on. To get be considered for the list, it has to predominantly be a JVM language, not just a language with a JVM backend port.
 
 We *do* check a lot more languages than those on the list, but we only include it here if there are more than 10 active repositories last month.
+
+  - Josh, Tyler and Logan
 
 # JVM language activity, May
 
@@ -13,7 +13,7 @@ Search: *language:xyz pushed:>2016-05-01*, result >= 10
                Officially                   Active
     Language    Released    Sponsor      Repositories
     =================================================
-    Java          1995      Oracle            185,034
+    Java*         1995      Oracle            185,034
     Scala         2004      EPFL                6,508
     Clojure       2007      Clojure team        2,696
     Groovy        2003      Groovy team         1,865
@@ -21,6 +21,8 @@ Search: *language:xyz pushed:>2016-05-01*, result >= 10
     Xtend         2011      Eclipse Foundation     73
     Frege         2011      Frege team             26
     Ceylon        2011      Red Hat                13
+
+**Help needed:** We would really like to segregate on Java version. If anyone got a good idea on how to do this reliably, please add an issue explaining how.
 
 # Update frequency of this list
 
